@@ -2,6 +2,13 @@
 
 Use this file to stop your agent from sounding generic.
 
+## Minimum acceptable version
+If you only have 10 minutes, add:
+- 10 banned words or phrases
+- 3 structural bans
+- 3 tone bans
+- 2 rhythm or punctuation rules
+
 ## Ban list
 Add words, phrases, and patterns you do not want.
 

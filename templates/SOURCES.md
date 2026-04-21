@@ -3,6 +3,12 @@
 ## Goal
 List the sources your scout should monitor.
 
+## Minimum acceptable version
+If you only have 10 minutes, add:
+- 5 trusted sources
+- 3 recurring themes
+- 3 things to ignore
+
 ## Trusted people
 Add names, links, and what they are good for.
 

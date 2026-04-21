@@ -24,7 +24,7 @@ It is a small markdown-first operating system for content.
 - a `voice-memory` skill to store how you actually sound
 - a `post-drafter` skill to turn one angle into one draft
 - a `post-editor` skill to cut generic AI language before publishing
-- templates, examples, and workshop files so people can personalize it fast
+- templates, examples, prompts, and workshop files so people can personalize it fast
 
 ## Who this is for
 - founders building a personal brand
@@ -40,20 +40,31 @@ It is a small markdown-first operating system for content.
 
 ## 15-minute setup
 1. Duplicate this repo.
-2. Fill in `templates/VOICE.md`, `templates/DO_NOT_SAY.md`, `templates/SOURCES.md`, and `templates/EXAMPLES.md`.
-3. Read `setup-guide.md`.
-4. Paste `prompts/first-run-prompt.md` into your agent.
-5. Start with one niche and one platform only.
+2. Pick one niche and one platform only.
+3. Choose your start mode:
+   - fastest: copy `example-setups/non-dev-founder-linkedin/` into `templates/` and adapt it
+   - blank-slate: fill `templates/VOICE.md`, `templates/DO_NOT_SAY.md`, `templates/SOURCES.md`, and `templates/EXAMPLES.md`
+4. Read `setup-guide.md`.
+5. Paste `prompts/bootstrap-setup-prompt.md` into your agent.
+6. Then run `prompts/first-run-prompt.md`.
 
 If this takes more than 30 minutes to personalize, it is too heavy.
 
+## Lowest-friction workshop path
+If you are running this live and want to avoid blank-page paralysis:
+1. copy `example-setups/non-dev-founder-linkedin/` into `templates/`
+2. replace the obvious parts with your own niche, audience, examples, and bans
+3. run `prompts/bootstrap-setup-prompt.md`
+4. run `prompts/first-run-prompt.md`
+5. edit one post and stop
+
 ## Fast start
-1. Add 5 past posts.
-2. Add 10 sources.
-3. Run one scout.
-4. Pick one angle.
-5. Draft one post.
-6. Edit once and stop.
+1. add 3 to 5 past posts
+2. add 5 to 10 sources
+3. run one scout
+4. pick one angle
+5. draft one post
+6. edit once and stop
 
 ## Core loop
 The whole system is built around one simple loop:
@@ -78,6 +89,8 @@ content-os-starter-kit/
     SOURCES.md
     EXAMPLES.md
     POST_SCORECARD.md
+  example-setups/
+    non-dev-founder-linkedin/
   example-workflows/
     daily-content-loop.md
     sample-niche-ai-agents.md
@@ -86,6 +99,7 @@ content-os-starter-kit/
     example-approved-angle.md
     example-generic-vs-edited.md
   prompts/
+    bootstrap-setup-prompt.md
     setup-checklist.md
     first-run-prompt.md
   workshop/
@@ -116,7 +130,10 @@ Take one angle and turn it into a real post draft in your tone.
 Catch generic AI writing and tighten the draft before publishing.
 
 ## Open these first
+- `setup-guide.md`
+- `prompts/bootstrap-setup-prompt.md`
 - `prompts/first-run-prompt.md`
+- `example-setups/non-dev-founder-linkedin/`
 - `example-workflows/daily-content-loop.md`
 - `examples/example-news-scout-output.md`
 - `examples/example-approved-angle.md`
@@ -133,11 +150,12 @@ Better prompts do not save weak taste.
 
 ## Workshop path
 For a live session, keep it brutally simple:
-1. customize the template files
-2. run one news scout
-3. pick one angle
-4. draft one post
-5. edit once and stop
+1. start from the example setup if people freeze on blank files
+2. customize the template files
+3. run one news scout
+4. pick one angle
+5. draft one post
+6. edit once and stop
 
 ## Packaged skills
 Ready-to-share `.skill` packages are in `dist/`.

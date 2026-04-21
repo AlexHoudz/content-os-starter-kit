@@ -1,5 +1,13 @@
 # VOICE.md
 
+## Minimum acceptable version
+If you only have 10 minutes, fill these 5 things:
+- who you are in 2 to 4 lines
+- who you write for
+- 3 to 5 tone words
+- 5 notes on what good sounds like
+- 5 notes on what bad sounds like
+
 ## Who I am
 Write 2 to 4 lines about who you are, what you do, and what kind of perspective you bring.
 

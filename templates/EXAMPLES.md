@@ -1,5 +1,11 @@
 # EXAMPLES.md
 
+## Minimum acceptable version
+If you only have 10 minutes, add:
+- 3 good examples
+- 1 bad example
+- a short note on why each one matters
+
 ## How to use this file
 Paste 5 to 10 examples of your past writing.
 
